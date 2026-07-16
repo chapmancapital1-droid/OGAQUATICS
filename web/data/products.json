@@ -1,0 +1,41 @@
+[
+  {
+    "id": "og-seed-001",
+    "sku": "TANK-55G-STARTER",
+    "name": "55-Gallon Living Room Reef Starter",
+    "description": "Complete glass aquarium kit ready for aquascaping — stand not included. Ideal first centerpiece tank.",
+    "priceCents": 28900,
+    "category": "tanks",
+    "imageUrl": "/brand/og-aquatics-promo-updated.png",
+    "featured": true,
+    "inStock": true,
+    "createdAt": "2026-07-16T00:00:00.000Z",
+    "updatedAt": "2026-07-16T00:00:00.000Z"
+  },
+  {
+    "id": "og-seed-002",
+    "sku": "SUP-FILTER-HOB-PRO",
+    "name": "Hang-On-Back Filter Pro",
+    "description": "Quiet multi-stage filtration for tanks up to 75 gallons. Easy media swaps.",
+    "priceCents": 6400,
+    "category": "support",
+    "imageUrl": "/brand/facebook-cover.jpg",
+    "featured": true,
+    "inStock": true,
+    "createdAt": "2026-07-16T00:00:00.000Z",
+    "updatedAt": "2026-07-16T00:00:00.000Z"
+  },
+  {
+    "id": "og-seed-003",
+    "sku": "SUP-LIGHT-RGBW",
+    "name": "RGBW Full-Spectrum LED Bar",
+    "description": "Day/night modes that make colors pop without cooking your livestock.",
+    "priceCents": 11900,
+    "category": "support",
+    "imageUrl": "/brand/og-aquatics-logo.jpg",
+    "featured": false,
+    "inStock": true,
+    "createdAt": "2026-07-16T00:00:00.000Z",
+    "updatedAt": "2026-07-16T00:00:00.000Z"
+  }
+]
